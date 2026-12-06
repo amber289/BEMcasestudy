@@ -13,3 +13,10 @@ parts:
       sections:
       - file: workshops/docs/02_1_zone
       - file: workshops/docs/02_2_zone
+    - file: workshops/docs/03_module_boundaries
+      sections:
+      - file: workshops/docs/03_1_boundaries
+    - file: workshops/docs/04_module_sharedwalls
+      sections:
+      - file: workshops/docs/04_1_sharedwalls
+      - file: workshops/docs/04_2_sharedwalls
