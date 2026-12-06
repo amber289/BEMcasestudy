@@ -5,11 +5,18 @@ parts:
   - caption: "Tutorials"
     numbered: true
     chapters:
-    - file: workshops/docs/01_module-one
+    - file: workshops/docs/01_module_climate
       sections:
-      - file: workshops/docs/01_1_bem
-      - file: workshops/docs/01_2_bem
-    - file: workshops/docs/02_module-two
+      - file: workshops/docs/01_1_climate
+      - file: workshops/docs/01_2_climate
+    - file: workshops/docs/02_module_zone
       sections:
-      - file: workshops/docs/02_1_case
-      - file: workshops/docs/02_2_case
+      - file: workshops/docs/02_1_zone
+      - file: workshops/docs/02_2_zone
+    - file: workshops/docs/03_module_boundaries
+      sections:
+      - file: workshops/docs/03_1_boundaries
+    - file: workshops/docs/04_module_sharedwalls
+      sections:
+      - file: workshops/docs/04_1_sharedwalls
+      - file: workshops/docs/04_2_sharedwalls
