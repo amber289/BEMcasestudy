@@ -20,3 +20,6 @@ parts:
       sections:
       - file: workshops/docs/04_1_sharedwalls
       - file: workshops/docs/04_2_sharedwalls
+    - file: workshops/docs_05_module_windows
+      sections:
+      - file: workshops/docs/05_1_windows
