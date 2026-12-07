@@ -1,16 +1,48 @@
-# Climate Analysis 
-The foundation of sustainable and environmental-driven design starts with a comprehensive understanding of climates. To ensure a building responds to its environment, we should start with analyzing high-fidelity EPW (EnergyPlus Weather) weather data.
+# Where can I find weather files?
 
-An EPW file records the weather for every hour of a typical year at one location, 8,760hours in total, including temperature, humidity solar radiation, cloud cover and wind. It is not the weather of one particular year. It is a "typical year" assembled from many years of measurements (TMY = Typical Meteorological Year), so it represents what the location usually experiences.
+## Get the weather file
 
+Go to [climate.onebuilding.org](https://climate.onebuilding.org). Go to
+**North and Central America – Region 4 → United States of America**.
 
-## Where can I find weather files?
-Weather data is most commonly stored in .epw files. You can get .epw files from three main websites:
+![climate.onebuilding.org region page](../static/climate1_1.png)
 
-[climate.onebuilding.org](https://climate.onebuilding.org): more recent weather files.
+On the United States page, press `Ctrl + F` (`Command + F` on Mac) and search for
+**Central Park**. Click the link and download the file.
 
-[Energyplus website](https://energyplus.net/weather) : hosted by the energyplus software website.
+![Searching for the Manhattan weather file](../static/climate1_2.png)
 
-[ladybug epw map](https://www.ladybug.tools/epwmap/) : created by Ladybug Tools, integratable in Grasshopper extension of Rhino.
+Unzip the file. You will see 7 files. We will only use the `.epw` file.
+Here is a brief description of the others:
 
-In this tutorial, we will use the weather files from [climate.onebuilding.org](https://climate.onebuilding.org) as they are more up to date.
+| File | What it is |
+|---|---|
+| `.epw` | EnergyPlus weather file (the one we use) |
+| `.clm` | Weather file for the simulation software ESP-r |
+| `.wea` | Weather file for the daylight simulation software Daysim |
+| `.pvsyst` | Weather file for the solar PV simulation software PVsyst |
+| `.ddy` | Design day file, used to size heating and cooling systems |
+| `.rain` | Precipitation data, if available |
+| `.stat` | EnergyPlus weather statistics |
+
+![The unzipped weather files](../static/climate1_3.png)
+
+## Load the weather file in CBE Clima Tool
+
+1. Go to the [CBE Clima Tool](https://clima.cbe.berkeley.edu). Click
+   **Drag and Drop or Select an EPW file from your computer** and select the
+   `.epw` file you just downloaded.
+
+   ![Uploading the EPW file to CBE Clima Tool](../static/climate1_4.png)
+
+2. The tool loads the weather file.
+
+   ![The weather file loaded in CBE Clima Tool](../static/climate1_5.png)
+
+3. Go to the **Climate Summary** tab for a brief summary of the climate. Earlier
+   versions of the CBE Clima Tool also showed the Köppen–Geiger climate classification,
+   which sorts climates into 5 main groups based on temperature and precipitation.
+   New York is classified as **Cfa**: C (temperate), f (no dry season) and a (hot summer),
+   which is a humid subtropical climate.
+
+   ![Climate Summary tab](../static/climate1_6.png)
