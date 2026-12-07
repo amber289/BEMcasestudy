@@ -4,7 +4,7 @@ The foundation of sustainable and environmental-driven design starts with a comp
 An EPW file records the weather for every hour of a typical year at one location, 8,760hours in total, including temperature, humidity solar radiation, cloud cover and wind. It is not the weather of one particular year. It is a "typical year" assembled from many years of measurements (TMY = Typical Meteorological Year), so it represents what the location usually experiences.
 
 
-# 1.1 Where can I find weather files?
+## Where can I find weather files?
 Weather data is most commonly stored in .epw files. You can get .epw files from three main websites:
 
 [climate.onebuilding.org](https://climate.onebuilding.org): more recent weather files.
