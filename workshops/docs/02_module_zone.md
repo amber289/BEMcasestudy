@@ -7,3 +7,13 @@ Install Rhino 8 with Grasshopper: here (https://www.rhino3d.com/download/archive
 # Rhino Template 
 Download the rhino8 template file here [BEM_layer_template_rh8](../downloads/BEM_layer_template_rh8)
 Download the rhino7 template file here[BEM_layer_template_rh7](../downloads/BEM_layer_template_rh7)
+
+# Case study model & its weather file
+Download the Tenement building Rhino8 model from Github: here[TenementBuilding_Example_rh8](../downloads/TenementBuilding_Example_rh8)
+Download the Tenement building Rhino7 model from Github: here[TenementBuilding_Example_rh7](../downloads/TenementBuilding_Example_rh7)
+
+Download the weather files folder from Github: here
+
+# Pollination Grasshopper plugin for simulation
+1. Install Pollination for Grasshopper: here
+2. Mac users: the Pollination installer is Windows-only. Install Ladybug Tools from [Food4Rhino](https://www.food4rhino.com/en/app/ladybug-tools) instead, following the [Mac installation steps](https://github.com/ladybug-tools/lbt-grasshopper/wiki/1.2-Mac-Installation-Steps). On Apple silicon Macs (M1 to M5), the installer will ask you to install Rosetta 2 first. To install it, run this command in Terminal: softwareupdate --install-rosetta --agree-to-license
