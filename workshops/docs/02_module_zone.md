@@ -17,3 +17,9 @@ Download the weather files folder from Github: here
 # Pollination Grasshopper plugin for simulation
 1. Install Pollination for Grasshopper: here
 2. Mac users: the Pollination installer is Windows-only. Install Ladybug Tools from [Food4Rhino](https://www.food4rhino.com/en/app/ladybug-tools) instead, following the [Mac installation steps](https://github.com/ladybug-tools/lbt-grasshopper/wiki/1.2-Mac-Installation-Steps). On Apple silicon Macs (M1 to M5), the installer will ask you to install Rosetta 2 first. To install it, run this command in Terminal: softwareupdate --install-rosetta --agree-to-license
+
+# Openstudio
+Ladybug Tools uses OpenStudio (which includes EnergyPlus) to run energy simulations.
+1. Windows: OpenStudio is already included in the Pollination installer, so you can skip this step.
+2. Mac: install the OpenStudio SDK yourself. Its version must match your Ladybug Tools version (Ladybug Tools 1.10 needs OpenStudio 3.10.0). See the compatibility matrix: [Compatibility Matrix](https://github.com/ladybug-tools/lbt-grasshopper/wiki/1.4-Compatibility-Matrix)
+
