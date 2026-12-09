@@ -8,17 +8,17 @@ parts:
     - file: workshops/docs/01_module_climate
       sections:
       - file: workshops/docs/01_1_climate
-    - file: workshops/docs/02_module_zone
+    - file: workshops/docs/02_module_beforestart
+    - file: workshops/docs/03_module_zone
       sections:
-      - file: workshops/docs/02_1_zone
-      - file: workshops/docs/02_2_zone
-    - file: workshops/docs/03_module_boundaries
+      - file: workshops/docs/03_1_zone
+    - file: workshops/docs/04_module_adjacency
       sections:
-      - file: workshops/docs/03_1_boundaries
-    - file: workshops/docs/04_module_sharedwalls
+      - file: workshops/docs/04_1_adjacency
+      - file: workshops/docs/04_2_adjacency
+    - file: workshops/docs/05_module_adiabatic
       sections:
-      - file: workshops/docs/04_1_sharedwalls
-      - file: workshops/docs/04_2_sharedwalls
-    - file: workshops/docs_05_module_windows
+      - file: workshops/docs/05_1_adiabatic
+    - file: workshops/docs/06_module_windows
       sections:
-      - file: workshops/docs/05_1_windows
+      - file: workshops/docs/06_1_windows
