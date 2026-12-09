@@ -8,7 +8,6 @@ parts:
     - file: workshops/docs/01_module_climate
       sections:
       - file: workshops/docs/01_1_climate
-      - file: workshops/docs/01_2_climate
     - file: workshops/docs/02_module_zone
       sections:
       - file: workshops/docs/02_1_zone
