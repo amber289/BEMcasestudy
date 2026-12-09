@@ -23,3 +23,9 @@ Ladybug Tools uses OpenStudio (which includes EnergyPlus) to run energy simulati
 1. Windows: OpenStudio is already included in the Pollination installer, so you can skip this step.
 2. Mac: install the OpenStudio SDK yourself. Its version must match your Ladybug Tools version (Ladybug Tools 1.10 needs OpenStudio 3.10.0). See the compatibility matrix: [Compatibility Matrix](https://github.com/ladybug-tools/lbt-grasshopper/wiki/1.4-Compatibility-Matrix)
 
+![compatability matrix](../static/beforestart2_1.png)
+
+Download OpenStudio 3.10.0 here: [OpenStudio v3.10.0](https://github.com/NREL/OpenStudio/releases/tag/v3.10.0). Under Assets, download the file ending in Darwin-arm64.dmg for Apple silicon Macs (M1 to M5), or Darwin-x86_64.dmg for Intel Macs.
+When the installer asks for the Installation Folder, choose /Users/[your username]/ladybug_tools/openstudio and keep all components checked.
+
+![compatability matrix](../static/beforestart2_2.png)
