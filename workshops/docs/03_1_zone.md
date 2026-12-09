@@ -1,4 +1,4 @@
-# From Design to Simulation Model
+## From Design to Simulation Model
 1. Open the case study file you downloaded in 2.3 (TenementBuilding_Example_rh8.3dm).
 2. The design model is on the **03_ARCH layer** and its sublayers: walls, floors, windows, doors, roof, stairs and furniture. It is detailed enough for drawings and renderings, but too detailed for an energy model.
 3. Based on the design model's massing, draw simplified closed masses on the 01_ENERGY > EM_Zones layer. Each mass will become one thermal zone. How you split the building is a modeling decision:
