@@ -59,4 +59,4 @@ If two masses are even slightly apart, they don’t touch, and their faces stay 
 Overlaps create extra faces that can’t be paired. Redraw the masses so they meet face to face (see 3.7).
 ## Skipping HB Intersect Solids
 If the touching faces are different sizes, HB Solve Adjacency can’t pair them. Always run Intersect Solids first, unless your model has only one room.
-- Using the wrong output: make sure every later step uses adj_rooms from HB Solve Adjacency. If you connect the rooms from 3.5 by mistake, the adjacencies are lost.
+## Using the wrong output: make sure every later step uses adj_rooms from HB Solve Adjacency. If you connect the rooms from 3.5 by mistake, the adjacencies are lost.
