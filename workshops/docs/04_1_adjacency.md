@@ -56,11 +56,7 @@ and connect interior_walls to a Custom Preview component. Only the walls between
 Delete the List Length and Custom Preview component after the check.
 
 # Common problems
-## Gaps between masses
-If two masses are even slightly apart, they don’t touch, and their faces stay exterior. Move the masses so they meet exactly, using Rhino’s object snaps.
-## Overlapping masses
-Overlaps create extra faces that can’t be paired. Redraw the masses so they meet face to face (see 3.7).
-## Skipping HB Intersect Solids
-If the touching faces are different sizes, HB Solve Adjacency can’t pair them. Always run Intersect Solids first, unless your model has only one room.
-## Using the wrong output
-Make sure every later step uses adj_rooms from HB Solve Adjacency. If you connect the rooms from 3.5 by mistake, the adjacencies are lost.
+1. **Gaps between masses**: If two masses are even slightly apart, they don’t touch, and their faces stay exterior. Move the masses so they meet exactly, using Rhino’s object snaps.
+2. **Overlapping masses**: Overlaps create extra faces that can’t be paired. Redraw the masses so they meet face to face (see 3.7).
+3. **Skipping HB Intersect Solids**: If the touching faces are different sizes, HB Solve Adjacency can’t pair them. Always run Intersect Solids first, unless your model has only one room.
+4. **Using the wrong output**: Make sure every later step uses adj_rooms from HB Solve Adjacency. If you connect the rooms from 3.5 by mistake, the adjacencies are lost.

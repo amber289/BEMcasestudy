@@ -61,13 +61,8 @@ Note that this is an assumption. If a neighboring building is unheated or later 
 4. In our model, 31 faces are adiabatic. If a party wall still shows as Outdoors, check the guide box in 5.2.
 
 # Common Problems
-## Guide boxes covering walls with windows
-A window can't be placed on an adiabatic wall, so in Chapter 6 those windows will fail to attach. Make sure the boxes don't reach light wells or any wall that has windows.
-## Gaps between the guide box and the wall
-If the box doesn't touch the wall, the wall stays Outdoors. Snap the box to the wall's surface.
-## A neighbor that covers only part of a wall
-Each wall face is changed as a whole. If a neighbor covers only the lower part of a wall, split the mass at the neighbor's roof line in Rhino, so the covered part becomes its own face.
-## Wrong order
-HB Properties by Guide Surface must come after HB Solve Adjacency and before the windows in Module 6.
-## Typos in the Panels
-type_ must be exactly "wall" and bc_ exactly "adiabatic". Not case-sensitive.
+1. **Guide boxes covering walls with windows**: A window can't be placed on an adiabatic wall, so in Chapter 6 those windows will fail to attach. Make sure the boxes don't reach light wells or any wall that has windows.
+2. **Gaps between the guide box and the wall**: If the box doesn't touch the wall, the wall stays Outdoors. Snap the box to the wall's surface.
+3. **A neighbor that covers only part of a wall**: Each wall face is changed as a whole. If a neighbor covers only the lower part of a wall, split the mass at the neighbor's roof line in Rhino, so the covered part becomes its own face.
+4. **Wrong order**: HB Properties by Guide Surface must come after HB Solve Adjacency and before the windows in Module 6.
+5. **Typos in the Panels**: type_ must be exactly "wall" and bc_ exactly "adiabatic". Not case-sensitive.

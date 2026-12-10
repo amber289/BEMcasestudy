@@ -15,7 +15,6 @@ parts:
     - file: workshops/docs/04_module_adjacency
       sections:
       - file: workshops/docs/04_1_adjacency
-      - file: workshops/docs/04_2_adjacency
     - file: workshops/docs/05_module_adiabatic
       sections:
       - file: workshops/docs/05_1_adiabatic

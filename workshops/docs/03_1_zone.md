@@ -58,13 +58,9 @@ Create a “List Length” component on the canvas. Connect the rooms output of 
 
 # Common problems
 If the number in the Panel doesn’t match, or HB Room From Solid turns red or orange, check for these problems:
-## Open polysurfaces
-Every mass must be closed. In Rhino, select a mass and check that the Properties panel says “Closed polysurface”. To find all open masses at once, type SelOpenPolysrf in the Rhino command line. Close planar holes with the Cap command, or redraw the mass.
-## Wrong layer
-Masses must be on the EM_Zones layer. Objects on 03_ARCH are not referenced and won’t become rooms. If you add, delete or move masses later, set the Geometry component again (3.3).
-## Overlapping masses
-Masses should touch each other, not overlap. Overlapping volumes are counted twice, and their shared faces can’t be matched in Chapter 4. Redraw the masses so they meet face to face.
-## Tip
-Click the small balloon at the top right of a red or orange component in grasshopper to read its message. It usually tells you which object caused the problem.
+1. **Open polysurfaces**: Every mass must be closed. In Rhino, select a mass and check that the Properties panel says “Closed polysurface”. To find all open masses at once, type SelOpenPolysrf in the Rhino command line. Close planar holes with the Cap command, or redraw the mass.
+2. **Wrong layer**: Masses must be on the EM_Zones layer. Objects on 03_ARCH are not referenced and won’t become rooms. If you add, delete or move masses later, set the Geometry component again (3.3).
+3. **Overlapping masses**: Masses should touch each other, not overlap. Overlapping volumes are counted twice, and their shared faces can’t be matched in Chapter 4. Redraw the masses so they meet face to face.
+4. **Tip**: Click the small balloon at the top right of a red or orange component in grasshopper to read its message. It usually tells you which object caused the problem.
 
 
