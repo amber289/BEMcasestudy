@@ -22,8 +22,8 @@ If a window is not attached to any wall, Honeybee doesn't treat it as a window. 
 :align: center
 ```
 <br/><br/>
-2. Create an "HB Aperture" component and connect the window geometry to its \_geo input.
-3. Create a Boolean Toggle, set it to True, and connect it to the operable_ input. This marks the windows as openable, which is how most tenement windows work and lets the model account for air coming in through open windows.
+2. Create an "HB Aperture" component and connect the window geometry to its \_geo input.\
+3. Create a Boolean Toggle, set it to True, and connect it to the operable_ input. This marks the windows as openable, which is how most tenement windows work and lets the model account for air coming in through open windows.\
 4. The Honeybee windows come out of the aperture output.
 ```{image} ../static/window/window6_3.png
 :width: 100%
@@ -55,7 +55,7 @@ If a window is not attached to any wall, Honeybee doesn't treat it as a window. 
 :align: center
 ```
 <br/><br/>
-3. Make sure the windows only go through HB Add Subface. Do not also connect them to the aperture_ input of HB Model, or they will become loose windows with no wall, which Honeybee turns into shading surfaces.
+3. Make sure the windows only go through HB Add Subface. Do not also connect them to the aperture_ input of HB Model, or they will become loose windows with no wall, which Honeybee turns into shading surfaces.\
 4. Delete the list length component after the check.
 
 # Common problems
