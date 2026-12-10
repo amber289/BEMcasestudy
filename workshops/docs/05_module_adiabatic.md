@@ -1,2 +1,2 @@
-# Intro to Module 5
-This is intro to module 5 on windows, apertures
+# Adiabatic
+In this study case, the tenement is a row building: its side walls are pressed against the buildings next door. Those neighbors are heated too, so very little heat passes through the shared party walls. Our model doesn't include the neighboring buildings, though, so it treats these walls as if they faced the open air. In this module, we draw the neighbors in Rhino and use them to mark the party walls as adiabatic, which means no heat passes through them.
