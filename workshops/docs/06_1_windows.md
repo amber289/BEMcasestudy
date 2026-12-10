@@ -22,7 +22,7 @@ If a window is not attached to any wall, Honeybee doesn't treat it as a window. 
 :align: center
 ```
 <br/><br/>
-2. Create an "HB Aperture" component and connect the window geometry to its _geo input.
+2. Create an "HB Aperture" component and connect the window geometry to its \_geo input.
 3. Create a Boolean Toggle, set it to True, and connect it to the operable_ input. This marks the windows as openable, which is how most tenement windows work and lets the model account for air coming in through open windows.
 4. The Honeybee windows come out of the aperture output.
 ```{image} ../static/window/window6_3.png
