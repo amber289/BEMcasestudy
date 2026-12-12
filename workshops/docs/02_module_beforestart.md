@@ -5,12 +5,14 @@ Before running any simulation, set up the software and files used throughout thi
 Install Rhino 8 with Grasshopper: <a href="https://www.rhino3d.com/download/archive/rhino/8/latest/" target="_blank">here</a>
 
 ## Rhino Template 
-Download the rhino8 template file here [BEM_layer_template_rh8](../downloads/BEM_layer_template_rh8)
-Download the rhino7 template file here [BEM_layer_template_rh7](../downloads/BEM_layer_template_rh7)
+Download the rhino8 template file: [BEM_layer_template_rh8](../downloads/BEM_layer_template_rh8)
+
+Download the rhino7 template file: [BEM_layer_template_rh7](../downloads/BEM_layer_template_rh7)
 
 ## Case study model & its weather file
-Download the Tenement building Rhino8 model from Github: here[TenementBuilding_Example_rh8](../downloads/TenementBuilding_Example_rh8)
-Download the Tenement building Rhino7 model from Github: here[TenementBuilding_Example_rh7](../downloads/TenementBuilding_Example_rh7)
+Download the Tenement building Rhino8 model from Github: [TenementBuilding_Example_rh8](../downloads/TenementBuilding_Example_rh8)
+
+Download the Tenement building Rhino7 model from Github: [TenementBuilding_Example_rh7](../downloads/TenementBuilding_Example_rh7)
 
 Download the weather files folder from Github: here
 
