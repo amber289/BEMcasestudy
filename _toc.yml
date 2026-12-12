@@ -24,6 +24,7 @@ parts:
     - file: workshops/docs/07_module_progncon
       sections:
       - file: workshops/docs/07_1_progncon
+      - file: workshops/docs/07_2_progncon
     - file: workshops/docs/08_module_hvac
       sections:
       - file: workshops/docs/08_1_hvac
