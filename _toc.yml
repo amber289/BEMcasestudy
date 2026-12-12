@@ -21,3 +21,6 @@ parts:
     - file: workshops/docs/06_module_windows
       sections:
       - file: workshops/docs/06_1_windows
+    - file: workshops/docs/07_module_hvac
+      sections:
+      - file: workshops/docs/07_1_hvac
