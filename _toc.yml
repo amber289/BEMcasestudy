@@ -33,4 +33,4 @@ parts:
       - file: workshops/docs/09_1_load
     - file: workshops/docs/10_module_export
       sections: 
-      - file: workshops/doc/10_1_export
+      - file: workshops/docs/10_1_export
