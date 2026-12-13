@@ -34,3 +34,6 @@ parts:
     - file: workshops/docs/10_module_export
       sections: 
       - file: workshops/docs/10_1_export
+    - file: workshops/docs/11_module_compare
+      sections:
+      - file: workshops/docs/11_1_compare
