@@ -33,3 +33,10 @@
 :align: center
 ```
 <br/><br/>
+# EQuest
+From Kyle Deolall's ME453 project, we have EQuest results to compare with.
+```{image} ../static/compare/compare11_8.png
+:width: 100%
+:align: center
+```
+<br/><br/>
