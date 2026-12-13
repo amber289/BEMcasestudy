@@ -1,0 +1,2 @@
+# Export to OpenStudio
+So far, everything has happened inside Grasshopper. In this module, we package the model into a single file that other tools can open: an OpenStudio Model (.osm). This file is what we hand over to teammates working in OpenStudio, and it is the starting point for the comparison in Chapter 11. Exporting also runs a full EnergyPlus simulation, which gives us the building's energy use intensity (EUI). 
