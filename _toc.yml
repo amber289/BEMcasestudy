@@ -28,3 +28,9 @@ parts:
     - file: workshops/docs/08_module_hvac
       sections:
       - file: workshops/docs/08_1_hvac
+    - file: workshops/docs/09_module_load
+      sections:
+      - file: workshops/docs/09_1_load
+    - file: workshops/docs/10_module_export
+      sections: 
+      - file: workshops/doc/10_1_export
