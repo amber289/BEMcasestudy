@@ -17,3 +17,19 @@
 :align: center
 ```
 <br/><br/>
+4. The results of the OpenStudio simulation match closely with the Grasshopper but are comparable to the realistic utility bills from ConEdison.
+```{image} ../static/compare/compare11_5.png
+:width: 100%
+:align: center
+```
+<br/><br/>
+```{image} ../static/compare/compare11_7.png
+:width: 100%
+:align: center
+```
+<br/><br/>
+```{image} ../static/compare/compare11_6.png
+:width: 100%
+:align: center
+```
+<br/><br/>
