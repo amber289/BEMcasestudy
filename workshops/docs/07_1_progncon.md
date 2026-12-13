@@ -46,7 +46,7 @@ For a New York tenement, heating is the largest part of the energy use, and two 
 <br/><br/>
 
 # Assign the program to the rooms.
-1. Add a Relay after the mod_obj output of HB Apply Setpoint Values, right check and label it "program".
+1. Add a Relay after the mod_obj output of HB Apply Setpoint Values, right click and label it "program".
 ```{image} ../static/progncon/progncon7_7.png
 :width: 100%
 :align: center
